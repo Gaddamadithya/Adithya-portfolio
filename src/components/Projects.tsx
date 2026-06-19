@@ -20,6 +20,20 @@ const projects = [
     accent: 'from-emerald-500 via-teal-500 to-cyan-500',
   },
   {
+  title: 'AI Powered Resume ATS Checker',
+  category: 'AI Career Assistant',
+  description:
+    'An AI-driven career tool that parses resumes, calculates ATS compatibility scores against job descriptions, highlights missing keywords, suggests bullet-point improvements, and drafts tailored cover letters and outreach emails.',
+  technologies: ['React.js', 'Node.js', 'MongoDB', 'Gemini AI', 'OAuth'],
+  features: [
+    'ATS compatibility scoring and side-by-side keyword matching',
+    'Interactive in-app resume text editor with instant re-analysis',
+    'AI cover letter and recruiter cold email generator',
+  ],
+  github: 'https://github.com/Gaddamadithya/ATS-Checker.git',
+  accent: 'from-teal-400 via-cyan-500 to-violet-500',
+},
+  {
     title: 'AI-Powered Web App Builder',
     category: 'AI Product Builder',
     description:
