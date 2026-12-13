@@ -90,7 +90,7 @@ const About = () => {
                   className="rounded-full bg-slate-950 px-5 text-white hover:bg-slate-800"
                 >
                   <a
-                    href="https://drive.google.com/file/d/1tekFoCi-CtVU4KIRyozXRv-nHXEGa1My/view?usp=sharing"
+                    href="https://drive.google.com/file/d/1FdwBmfG3eFQilTGYTbj7SUR1HrJ8wdtQ/view?usp=sharing"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
